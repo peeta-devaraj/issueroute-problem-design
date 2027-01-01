@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived.** A design document from an internship task, kept for reference. No model was trained in this repository.
+
 # Task 1 — AI Problem Design
 
 **Project:** IssueRoute — Human-reviewed GitHub issue classification  
